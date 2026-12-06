@@ -22,6 +22,8 @@
 
 3. **[Práctica 3: Manejo de pila manual (`PilaM.asm`)](PilaM.asm)**
    * **¿Qué hace?** Calcula el área de un rectángulo (`base * altura`) pasando los parámetros manualmente a través de la pila (`PUSH`) hacia el procedimiento `ObtenerArea`, el cual accede a ellos creando su propio marco de pila (`EBP`) y limpia los argumentos al retornar mediante `RET 8`. Además, verifica al finalizar que el puntero de pila (`ESP`) quede equilibrado y que el registro `EBX` conserve su valor original intacto.
+   * <img width="938" height="692" alt="image" src="https://github.com/user-attachments/assets/fffa04f2-324c-4a2b-ac1e-dd15147b6d74" />
+
 
 4. **[Práctica 4: Procedimientos anidados (`ProcedimientosAnidados.asm`)](ProcedimientosAnidados.asm)**
    * **¿Qué hace?** Ilustra el flujo de ejecución y el apilamiento de direcciones de retorno en llamadas encadenadas: `main` invoca a `ImprimirInforme`, este a `ImprimirTitulo` y este último a `ImprimirLinea`. Cada nivel imprime mensajes de entrada (`-->`) y salida (`<--`) junto con partes de un reporte, evidenciando el comportamiento LIFO (*Last-In, First-Out*) de la pila del procesador.
