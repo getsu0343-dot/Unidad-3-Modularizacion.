@@ -17,6 +17,8 @@
 
 2. **[Práctica 2: Uso de Macros (`Macros.asm`)](Macros.asm)**
    * **¿Qué hace?** Demuestra las ventajas de la modularización mediante macros comparando dos formas de imprimir mensajes en pantalla: utilizando una macro personalizada (`ImprimirTexto`) que encapsula la carga de dirección (`OFFSET`), `WriteString` y el salto de línea (`Crlf`), frente a escribir esas mismas instrucciones de forma repetitiva y manual.
+   * <img width="886" height="578" alt="image" src="https://github.com/user-attachments/assets/e90c12eb-1bf6-42c9-934b-fb07af7f47bd" />
+
 
 3. **[Práctica 3: Manejo de pila manual (`PilaM.asm`)](PilaM.asm)**
    * **¿Qué hace?** Calcula el área de un rectángulo (`base * altura`) pasando los parámetros manualmente a través de la pila (`PUSH`) hacia el procedimiento `ObtenerArea`, el cual accede a ellos creando su propio marco de pila (`EBP`) y limpia los argumentos al retornar mediante `RET 8`. Además, verifica al finalizar que el puntero de pila (`ESP`) quede equilibrado y que el registro `EBX` conserve su valor original intacto.
