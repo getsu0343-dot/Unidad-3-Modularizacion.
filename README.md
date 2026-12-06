@@ -27,3 +27,5 @@
 
 4. **[Práctica 4: Procedimientos anidados (`ProcedimientosAnidados.asm`)](ProcedimientosAnidados.asm)**
    * **¿Qué hace?** Ilustra el flujo de ejecución y el apilamiento de direcciones de retorno en llamadas encadenadas: `main` invoca a `ImprimirInforme`, este a `ImprimirTitulo` y este último a `ImprimirLinea`. Cada nivel imprime mensajes de entrada (`-->`) y salida (`<--`) junto con partes de un reporte, evidenciando el comportamiento LIFO (*Last-In, First-Out*) de la pila del procesador.
+   * <img width="923" height="701" alt="image" src="https://github.com/user-attachments/assets/0f192f84-9e29-4e90-a759-60bb0f03519f" />
+
