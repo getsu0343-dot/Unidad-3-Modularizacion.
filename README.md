@@ -10,7 +10,14 @@
 
 ## Índice de Prácticas
 
-1. [Práctica 1: Manejo de cadena vacía](CadenaV.asm)
-2. [Práctica 2: Uso de Macros](Macros.asm)
-3. [Práctica 3: Manejo de pila manual](PilaM.asm)
-4. [Práctica 4: Procedimientos anidados](ProcedimientosAnidados.asm)
+1. **[Práctica 1: Manejo de cadena vacía (`CadenaV.asm`)](CadenaV.asm)**
+   * **¿Qué hace?** Solicita una cadena de texto al usuario (hasta 100 caracteres) y delega el conteo de longitud al procedimiento `ContarCaracteres` recorriendo la memoria hasta encontrar el carácter nulo (`0`). Si el usuario presiona *Enter* sin escribir nada (longitud `0`), muestra un mensaje de error y vuelve a pedir el texto; de lo contrario, imprime el total de caracteres y la cadena almacenada.
+
+2. **[Práctica 2: Uso de Macros (`Macros.asm`)](Macros.asm)**
+   * **¿Qué hace?** Demuestra las ventajas de la modularización mediante macros comparando dos formas de imprimir mensajes en pantalla: utilizando una macro personalizada (`ImprimirTexto`) que encapsula la carga de dirección (`OFFSET`), `WriteString` y el salto de línea (`Crlf`), frente a escribir esas mismas instrucciones de forma repetitiva y manual.
+
+3. **[Práctica 3: Manejo de pila manual (`PilaM.asm`)](PilaM.asm)**
+   * **¿Qué hace?** Calcula el área de un rectángulo (`base * altura`) pasando los parámetros manualmente a través de la pila (`PUSH`) hacia el procedimiento `ObtenerArea`, el cual accede a ellos creando su propio marco de pila (`EBP`) y limpia los argumentos al retornar mediante `RET 8`. Además, verifica al finalizar que el puntero de pila (`ESP`) quede equilibrado y que el registro `EBX` conserve su valor original intacto.
+
+4. **[Práctica 4: Procedimientos anidados (`ProcedimientosAnidados.asm`)](ProcedimientosAnidados.asm)**
+   * **¿Qué hace?** Ilustra el flujo de ejecución y el apilamiento de direcciones de retorno en llamadas encadenadas: `main` invoca a `ImprimirInforme`, este a `ImprimirTitulo` y este último a `ImprimirLinea`. Cada nivel imprime mensajes de entrada (`-->`) y salida (`<--`) junto con partes de un reporte, evidenciando el comportamiento LIFO (*Last-In, First-Out*) de la pila del procesador.
