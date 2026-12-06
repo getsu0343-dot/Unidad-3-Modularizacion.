@@ -12,6 +12,8 @@
 
 1. **[Práctica 1: Manejo de cadena vacía (`CadenaV.asm`)](CadenaV.asm)**
    * **¿Qué hace?** Solicita una cadena de texto al usuario (hasta 100 caracteres) y delega el conteo de longitud al procedimiento `ContarCaracteres` recorriendo la memoria hasta encontrar el carácter nulo (`0`). Si el usuario presiona *Enter* sin escribir nada (longitud `0`), muestra un mensaje de error y vuelve a pedir el texto; de lo contrario, imprime el total de caracteres y la cadena almacenada.
+   * <img width="367" height="388" alt="image" src="https://github.com/user-attachments/assets/2827795d-a464-4e8c-a0a8-acb2d463d0c5" />
+
 
 2. **[Práctica 2: Uso de Macros (`Macros.asm`)](Macros.asm)**
    * **¿Qué hace?** Demuestra las ventajas de la modularización mediante macros comparando dos formas de imprimir mensajes en pantalla: utilizando una macro personalizada (`ImprimirTexto`) que encapsula la carga de dirección (`OFFSET`), `WriteString` y el salto de línea (`Crlf`), frente a escribir esas mismas instrucciones de forma repetitiva y manual.
